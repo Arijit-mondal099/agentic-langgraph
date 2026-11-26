@@ -1,0 +1,18 @@
+# Application Environment
+python-dotenv
+pydantic
+ipykernel
+
+# LangChain Core
+langchain
+langgraph
+langsmith
+
+# LLM Providers
+langchain-openai
+langchain-google-genai
+langchain-groq
+
+# LangChain Tools
+langchain-tavily
+
